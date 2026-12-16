@@ -1,6 +1,6 @@
 # Vertical farming using IoT
 
-This ESP32 project monitors temperature, humidity, soil moisture, and reservoir water level. It displays temperature, soil moisture, and pump status on a 16×2 I²C LCD. The firmware controls an irrigation relay from the sensor readings and includes a grow-light output and Arduino IoT Cloud integration.
+This ESP32 project monitors temperature, humidity, soil moisture, and reservoir water level. It displays temperature, soil moisture, and pump status on a 16×2 I²C LCD. The firmware controls an irrigation relay from the sensor readings and includes a grow-light output and Arduino IoT Cloud integration. Since there nothing to change stfu
 
 ## Hardware and pin assignments
 
